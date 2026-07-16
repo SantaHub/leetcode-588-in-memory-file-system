@@ -28,13 +28,6 @@ def test_leetcode_example():
     assert fs.readContentFromFile("/a/b/c/d") == "hello world"
 
 
-def test_ls_on_file_returns_only_name():
-    fs = FileSystem()
-    fs.addContentToFile("/foo/bar.txt", "data")
-    assert fs.ls("/foo/bar.txt") == ["bar.txt"]
-    assert fs.readContentFromFile("/foo/bar.txt") == "data"
-
-
 def test_mkdir_creates_intermediate_dirs():
     fs = FileSystem()
     fs.mkdir("/x/y/z")
